@@ -78,7 +78,7 @@ All downstream machine learning procedures and figure generation scripts load di
 | `DT_LCPM_filtered_final_Gene_Protein_full_Batch.RData` | BDL Cohort (ComBat Corrected) | BDL ($n=18$) | 16,974 rows $\times$ 18 cols | Intra-cohort BDL batch-corrected modeling |
 | `DTccl4_filtered_final_Gene_Protein_full.RData` | $\text{CCl}_4$ Cohort (Raw $\log\text{CPM}$) | $\text{CCl}_4$ ($n=36$) | 33,948 rows $\times$ 17 cols | Intra-cohort $\text{CCl}_4$ modeling & diagnostics |
 | `DTccl4_filtered_final_Gene_Protein_full_Batch.RData` | $\text{CCl}_4$ Cohort (ComBat Corrected) | $\text{CCl}_4$ ($n=36$) | 33,948 rows $\times$ 18 cols | Intra-cohort $\text{CCl}_4$ batch-corrected modeling |
-| `Supplementary_Table_1_RNA_Protein_Pairs.xlsx` | Journal Wide Matrix | Both ($N=54$) | 54 mice $\times$ 3,775 cols | Complete publication multi-omics table (0 NAs) |
+| `Supplementary_Table_1_RNA_Protein_Pairs.xlsx` | Journal Wide Matrix | Both ($N=54$) | 54 mice $\times$ 3,775 cols | Complete publication multi-omics table |
 
 ---
 
