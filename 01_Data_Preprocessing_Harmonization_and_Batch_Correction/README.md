@@ -134,5 +134,5 @@ To ensure complete clarity for peer reviewers, the repository maintains two para
 | `processed_data/DT_LCPM_filtered_final_Gene_Protein_full_Batch.RData` | ComBat Corrected | BDL ($n=18$) | 943 pairs $\times$ 18 mice |
 | `processed_data/DTccl4_filtered_final_Gene_Protein_full_Batch.RData` | ComBat Corrected | $\text{CCl}_4$ ($n=36$) | 943 pairs $\times$ 36 mice |
 | `processed_data/DTccl4_DT_LCPM_BatchCorrected_3_Groups.RData` | **Master 2 (Merged ComBat)** | Both ($N=54$) | 50,922 observations |
-| `Supplementary_Table_1_RNA_Protein_Pairs.xlsx` | Journal Wide Matrix | Both ($N=54$) | 54 rows $\times$ 3,775 cols (0 NAs) |
+| `Supplementary_Table_1_RNA_Protein_Pairs.xlsx` | Journal Wide Matrix | Both ($N=54$) | 54 rows $\times$ 3,775 cols |
 | `DTccl4_DT_LCPM_Raw_BatchCorrected.xlsx` | Long Data Table | Both ($N=54$) | 50,922 rows $\times$ 21 cols |
