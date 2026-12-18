@@ -54,6 +54,27 @@ Rather than relying on arbitrary manual thresholds, the boundaries defining the 
 | **Round** | **Green** (`#4CAF50`) | $0.528 \le \text{Ratio} \le 1.014 \;\land\; |R| < 0.070$ | Isotropic basal biological noise. |
 | **Unclassified** | **Grey** (`#BDBDBD`) | Intermediate / unassigned | Non-distinct dispersion pattern. |
 
+
+## Cloud Classification and Decision Boundaries
+
+The following table summarizes the five cloud categories identified in the bivariate dispersion analysis, their corresponding color codes, decision boundaries, and biological interpretations.
+
+| Cloud Category | Color Code | Derived Decision Boundary | Biological Meaning |
+|---|---|---|---|
+| **Diagonal** | 🔵 Blue `#2196F3` | `abs(R) > 0.467 AND 0.528 <= Ratio <= 1.014` | Strong translational coupling; RNA directly drives Protein. |
+| **Horizontal** | 🟠 Orange `#FF9800` | `Ratio > 1.014 AND abs(R) < 0.673` | High transcriptomic variance; post-transcriptional buffering. |
+| **Vertical** | 🟣 Purple `#9C27B0` | `Ratio < 0.528 AND abs(R) < 0.673` | High proteomic variance; dominant post-translational regulation. |
+| **Round** | 🟢 Green `#4CAF50` | `0.528 <= Ratio <= 1.014 AND abs(R) < 0.070` | Isotropic basal biological noise. |
+| **Unclassified** | ⚪ Grey `#BDBDBD` | Intermediate / unassigned | Non-distinct dispersion pattern. |
+
+### Interpretation
+
+- **Diagonal:** Strong RNA–protein coupling.
+- **Horizontal:** Transcriptomic variability exceeds proteomic variability.
+- **Vertical:** Proteomic variability exceeds transcriptomic variability.
+- **Round:** Approximately isotropic dispersion with weak correlation.
+- **Unclassified:** Does not meet the defined classification criteria.
+
 ---
 
 ## 4. Script & File Layout in Repository
