@@ -86,15 +86,7 @@ The numerical estimates and criteria for all 22 tested models are compiled into 
 
 ---
 
-## 4. Manuscript Integration Text
-
-The following paragraph is incorporated into the main results section of the manuscript:
-
-> *"To assess whether the apparent coupling regimes were supported by the underlying data independently of the predefined DiPa thresholds, we fitted constrained Gaussian mixture models to the joint distributions of mRNA and protein log$_2$ fold changes. Model selection using the Bayesian information criterion (BIC) favored a two-component model for BDL ($\Delta\mathrm{BIC} = -304.8$ relative to a single-component model), comprising a dominant diagonal component (90.9\%) and a smaller vertically oriented component (9.1\%), whereas a three-component model was favored for CCl$_4$ ($\Delta\mathrm{BIC} = -222.3$), resolving diagonal (61.6\%), vertical (30.2\%) and horizontal (8.2\%) components (\textbf{Supplementary Fig.~6 and Supplementary Table~5}). These results indicate that a single bivariate distribution was insufficient to describe the observed data and support the presence of distinct statistical subpopulations with different mRNA--protein response geometries. Thus, the observed patterns are not adequately explained by a single uniform relationship between mRNA and protein abundance."*
-
----
-
-## 5. Execution & Reproduction
+## 4. Execution & Reproduction
 
 To reproduce Supplementary Figure 6 and Supplementary Table 5 from scratch, execute:
 
