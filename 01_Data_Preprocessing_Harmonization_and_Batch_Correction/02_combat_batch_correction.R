@@ -1,16 +1,3 @@
-# ==============================================================================
-# SCRIPT: Batch_Effect_Correction_OilControl.R
-#
-# IMPLEMENTATION OF BATCH CORRECTION WITH A DIFFERENT CONTROL DEFINITION
-#
-# HYPOTHESIS TEST: Prof. Hengstler's idea. 
-# "What if we use the mice that ACTUALLY received the Oil injection (Months 2 & 12) 
-# as the CCl4 Control group for Batch Correction, rather than the Naive Month 0 mice?"
-#
-# This script applies the same ComBat correction but reassigns the "DiseaseGroup" 
-# metadata exactly according to this hypothesis.
-# ==============================================================================
-
 library(data.table)
 
 # -------------------------------------------------------------------------
