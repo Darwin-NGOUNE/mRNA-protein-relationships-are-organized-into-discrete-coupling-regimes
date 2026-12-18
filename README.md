@@ -1,4 +1,4 @@
-# Discrete-coupling-regimes-govern-mRNA-protein-relationships-and-predictability
+# mRNA-protein relationships are organized into discrete coupling regimes that determine predictability of protein abundance
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![R: >= 4.1.0](https://img.shields.io/badge/R-%3E%3D_4.1.0-blue.svg)](https://www.r-project.org/)
