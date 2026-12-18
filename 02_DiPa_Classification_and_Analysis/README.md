@@ -41,21 +41,9 @@ The 2D coordinate for each pair is: $(x_j, y_j) = \left( \log_2(\text{Ratio}_{G,
 | **Total** | | | | **943** | **943** | **410** |
 
 ---
-
 ## 3. Unsupervised Data-Driven Cloud Morphology Derivation (`Cloud_Threshold_DataDriven.R`)
 
 Rather than relying on arbitrary manual thresholds, the boundaries defining the 4 canonical scatterplot shapes were derived using **2D $K$-Means clustering ($K = 4$, $n_{\text{start}} = 50$, $\text{seed} = 42$)** on the normalized space of variance ratio $\text{Ratio} = \frac{\text{SD}(\text{RNA})}{\text{SD}(\text{Protein})}$ and absolute Pearson correlation $|R|$:
-
-| Cloud Category | Color Code | Derived Decision Boundary | Biological Meaning |
-| :--- | :---: | :--- | :--- |
-| **Diagonal** | **Blue** (`#2196F3`) | $|R| > 0.467 \;\land\; 0.528 \le \text{Ratio} \le 1.014$ | Strong translational coupling; RNA directly drives Protein. |
-| **Horizontal** | **Orange** (`#FF9800`) | $\text{Ratio} > 1.014 \;\land\; |R| < 0.673$ | High transcriptomic variance; post-transcriptional buffering. |
-| **Vertical** | **Purple** (`#9C27B0`) | $\text{Ratio} < 0.528 \;\land\; |R| < 0.673$ | High proteomic variance; dominant post-translational regulation. |
-| **Round** | **Green** (`#4CAF50`) | $0.528 \le \text{Ratio} \le 1.014 \;\land\; |R| < 0.070$ | Isotropic basal biological noise. |
-| **Unclassified** | **Grey** (`#BDBDBD`) | Intermediate / unassigned | Non-distinct dispersion pattern. |
-
-
-## Cloud Classification and Decision Boundaries
 
 The following table summarizes the five cloud categories identified in the bivariate dispersion analysis, their corresponding color codes, decision boundaries, and biological interpretations.
 
