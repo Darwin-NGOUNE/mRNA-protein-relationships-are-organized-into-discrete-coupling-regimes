@@ -72,7 +72,6 @@ The following table summarizes the five cloud categories identified in the bivar
 │
 ├── 📄 01_calculate_dipa_quadrants.R           # Computes fold-change ratios on raw counts & assigns DiPa 0 to 7
 ├── 📄 Cloud_Threshold_DataDriven.R            # Unsupervised 2D K-means clustering deriving optimal cloud boundaries
-├── 📊 Cloud_Threshold_DataDriven.pdf          # 4-panel master diagnostic figure of cluster boundaries & distributions
 └── 📄 README.md                               # Stage 02 documentation
 ```
 
