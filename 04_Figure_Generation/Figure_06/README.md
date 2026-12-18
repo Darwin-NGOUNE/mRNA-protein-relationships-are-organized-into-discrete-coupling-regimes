@@ -83,10 +83,3 @@ Figure_06/
 ```
 
 ---
-
-## 5. Nature Communications Figure Legend
-
-> **Figure 6: Merged cohort modeling performance, representative predictions, and multi-model cross-cohort benchmarking.**  
-> **(A)** Test prediction accuracy (Bravais-Pearson correlation $\mathbf{\rho_{\text{BP}}}$) across DiPa quadrants (DiPa 1--2, DiPa 3--4, DiPa 5--6, and DiPa 8) under Procedure 3 ($\mathbf{\text{BDL} + \text{CCl}_4}$, $n = 54$) comparing Baseline, Mastery 50, RF + LASSO, and RF + RF architectures. Percentages indicate the proportion of proteins achieving high ($\rho_{\text{BP}} \ge 0.8$) and moderate ($\rho_{\text{BP}} \ge 0.5$) accuracy below the $-1.00$ baseline.  
-> **(B, C)** Representative $1 \times 4$ scatterplots displaying measured versus model-predicted protein abundances at the $75^{\text{th}}$ performance percentile across DiPa quadrants under Procedure 3 subset ($\mathbf{\text{Protein model: BDL} + \text{CCl}_4}$, **B**) and full cohort ($\mathbf{\text{Protein model: BDL} + \text{CCl}_4\text{ (all animals)}}$, **C**) evaluations. Inset metrics show non-bold group median and pair-specific Bravais-Pearson correlation $\rho_{\text{BP}}$, $\text{RMSE}$, $\text{nRMSE}$, and $R^2$.  
-> **(D)** Cross-cohort benchmark under Procedure 1 ($\mathbf{\text{Train BDL, test } \text{CCl}_4}$) comparing 4 machine learning architectures: Baseline, Mastery 50, RF + LASSO, and RF + RF.

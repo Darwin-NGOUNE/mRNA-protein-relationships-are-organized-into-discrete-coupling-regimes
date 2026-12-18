@@ -65,7 +65,3 @@ Supplementary_Figure_03/
 
 ---
 
-## 5. Nature Communications Supplementary Figure Legend
-
-> **Supplementary Figure 3: Comprehensive multi-model benchmarking across intra-cohort cross-validation procedures.**  
-> **(A, B)** Test prediction accuracy (Bravais-Pearson correlation $\mathbf{\rho_{\text{BP}}}$) across DiPa quadrants (DiPa 1--2, DiPa 3--4, DiPa 5--6, and DiPa 8) under Procedure 5 comparing 4 machine learning architectures: Baseline ($B_j$), Mastery 50, RF + LASSO, and RF + RF within BDL ($n = 18$, **A**) and $\text{CCl}_4$ ($n = 36$, **B**). Percentages indicate the proportion of proteins achieving high ($\rho_{\text{BP}} \ge 0.8$) and moderate ($\rho_{\text{BP}} \ge 0.5$) correlation sitting below the bounded $-1.00$ baseline.

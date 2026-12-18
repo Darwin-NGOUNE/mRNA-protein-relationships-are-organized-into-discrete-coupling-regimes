@@ -76,9 +76,3 @@ Figure_04/
 ```
 
 ---
-
-## 5. Nature Communications Figure Legend
-
-> **Figure 4: Cross-cohort DiPa group overlap, statistical conservation, and linear centroid slope dynamics across liver injury etiologies.**  
-> **(A)** Cross-cohort overlap analysis comparing DiPa group assignments of 943 shared mRNA–protein pairs between cholestatic (BDL, $D$, yellow) and toxic ($\text{CCl}_4$, $T$, blue) murine models. For each DiPa group (groups 1–8), inner counts display group-specific and shared pairs ($O$), alongside the total universe ($A = 943$). Bottom annotations report the Overlap Index ($D_i = (O \cdot A)/(D \cdot T)$) and Fisher’s exact test $P$-values ($^{**}P < 0.01, ^{***}P < 0.001$, ns: not significant).  
-> **(B, C)** Empirical probability density distributions of centroid trajectory slopes ($m = \Delta\text{Protein}/\Delta\text{RNA}$) for concordant DiPa group 1 (Up-Up, blue) and DiPa group 2 (Down-Down, red) in BDL ($N_1 = 146, N_2 = 137$, **B**) and $\text{CCl}_4$ ($N_1 = 95, N_2 = 76$, **C**). Dashed vertical lines indicate the proportional stoichiometric bounds ($0.5 \le m \le 1.5$).

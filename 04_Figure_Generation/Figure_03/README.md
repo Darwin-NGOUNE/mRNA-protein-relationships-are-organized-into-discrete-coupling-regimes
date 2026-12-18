@@ -85,9 +85,3 @@ Figure_03/
 ```
 
 ---
-
-## 5. Nature Communications Figure Legend
-
-> **Figure 3: Differentiation Pattern (DiPa) classification resolves discrete coupling and decoupling regimes between mRNA and protein dynamics in liver injury.**  
-> **(A, C)** Two-dimensional DiPa coordinate manifolds mapping transcript fold-change ($\log_2(\text{fold change}_{\text{RNA}})$, $x$-axis) against protein fold-change ($\log_2(\text{fold change}_{\text{Protein}})$, $y$-axis) for BDL ($N = 18$, **A**) and $\text{CCl}_4$ ($N = 31$, **C**) cohorts across all 943 matched core pairs. Dashed threshold lines ($\pm 0.5$, corresponding to $\sim 1.41$-fold change) delineate the 8 discrete DiPa coupling quadrants: Concordant Up/Down (1 & 2), Protein-dominant (3 & 4), mRNA-dominant / Buffered (5 & 6), Discordant (7), and Central Non-regulated (8). Archetypal representative pairs from each quadrant are highlighted with black diamond markers.  
-> **(B, D)** Measured sample-level abundance scatter plots for prototypical transcript–protein pairs (Pairs 1–8) representing each DiPa quadrant in BDL (**B**) and $\text{CCl}_4$ (**D**). Blue points indicate healthy control animals, red points denote fibrotic disease animals, and colored crosses (`+`) mark respective subgroup centroids (*Schwerpunkte*) linked by trajectory vectors. Bold annotations summarize total Bravais-Pearson correlation ($\rho_{\text{BP}}$), intra-control correlation ($\rho_{\text{C}}$), and intra-disease correlation ($\rho_{\text{D}}$).

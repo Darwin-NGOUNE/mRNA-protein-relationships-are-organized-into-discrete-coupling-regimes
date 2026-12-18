@@ -77,13 +77,3 @@ Supplementary_Figure_01/
 ```
 
 ---
-
-## 5. Nature Communications Supplementary Figure Legends
-
-### Legend for Supplementary Figure 1A:
-> **Supplementary Figure 1A: Full-cohort principal component analyses across all experimental animals.**  
-> Principal component analyses (PCA) of RNA expression and protein abundance across all 18 BDL mice (top, Sham + vehicle, BDL + vehicle, BDL + AS0369) and all 36 $\text{CCl}_4$ mice (bottom, mineral oil controls and $\text{CCl}_4$ treated animals at 2, 6, and 12 months).
-
-### Legend for Supplementary Figure 1B:
-> **Supplementary Figure 1B: Global transcriptomic and proteomic expression landscapes across all experimental animals.**  
-> Hierarchically clustered expression heatmaps displaying all 943 shared transcripts (left) and proteins (right) for BDL (top row, $n = 18$) and $\text{CCl}_4$ (bottom row, $n = 36$) across all individual animals without sample exclusion.

@@ -100,11 +100,3 @@ Figure_02/
 ```
 
 ---
-
-## 5. Nature Communications Figure Legend
-
-> **Figure 2: Global transcriptomic and proteomic landscapes, disease trajectory segregation, and modular correlation networks in cholestatic and toxic liver injury.**  
-> **(A)** Principal component analyses (top) and volcano distributions (bottom, $\log_2(\text{fold change})$ versus $-\log_{10}(P\text{ value})$) demonstrating robust molecular separation between control and diseased animals across transcriptomes and proteomes in BDL ($N = 18$) and $\text{CCl}_4$ ($N = 31$) cohorts. Red points denote significantly regulated features ($P < 0.05, |\log_2\text{FC}| > 1$).  
-> **(B)** Hierarchically clustered expression heatmaps of all 943 shared core transcripts (top) and proteins (bottom) across individual animals in BDL (left) and $\text{CCl}_4$ (right). Column annotation bars display individual mouse identifiers (`No. 1`–`No. 12`) and disease states.  
-> **(C)** Pairwise Pearson correlation matrices ($943 \times 943$) for mRNA (top) and Protein (bottom) across BDL and $\text{CCl}_4$, sorted according to consensus hierarchical clustering order, alongside differential correlation matrices ($\Delta \rho_{\text{BP}} = \rho_{\text{BDL}} - \rho_{\text{CCl}_4}$). Dedicated colorbars denote correlation coefficient scale ($-1.0$ to $+1.0$) and differential correlation scale ($-1.5$ to $+1.5$).  
-> **(D)** Empirical probability density distributions of absolute pairwise Pearson correlation coefficients ($|\rho_{\text{BP}}|$) across hierarchical nearest-neighbor ranks ($\text{Top 1}$ to $\text{Top 100}$) for BDL (left) and $\text{CCl}_4$ (right), highlighting the universal high-correlation "Best Friends" principle in the proteome.

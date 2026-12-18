@@ -61,8 +61,3 @@ Supplementary_Figure_02/
 ```
 
 ---
-
-## 5. Nature Communications Supplementary Figure Legend
-
-> **Supplementary Figure 2: Identification of Master Proteins and central proteomic hubs across liver injury models.**  
-> **(A, B)** Ranking and correlation profiles of central "Master Proteins" identified in BDL ($n = 18$, **A**) and $\text{CCl}_4$ ($n = 36$, **B**). Master proteins maintain widespread high Pearson correlation coefficients ($\rho_{\text{BP}} > 0.85$) with large subsets of the proteome, serving as representative hub biomarkers of global fibrotic remodeling.

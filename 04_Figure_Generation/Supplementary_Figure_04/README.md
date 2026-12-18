@@ -42,8 +42,3 @@ Supplementary_Figure_04/
 ```
 
 ---
-
-## 4. Nature Communications Supplementary Figure Legend
-
-> **Supplementary Figure 4: Cross-cohort multi-model benchmarking under Procedure 1 Direction 2 ($\text{Train }\text{CCl}_4 \rightarrow \text{Test BDL}$).**  
-> Test prediction accuracy (Bravais-Pearson correlation $\rho_{\text{BP}}$) across DiPa quadrants under Procedure 1 Direction 2 comparing 4 machine learning architectures: Baseline ($B_j$), Mastery 50, Protein (RF + Lasso), and Protein (RF + RF). Percentages indicate the fraction of proteins achieving high ($\rho_{\text{BP}} \ge 0.8$) and moderate ($\rho_{\text{BP}} \ge 0.5$) test performance when trained on toxic necrosis and tested on cholestatic biliary fibrosis.

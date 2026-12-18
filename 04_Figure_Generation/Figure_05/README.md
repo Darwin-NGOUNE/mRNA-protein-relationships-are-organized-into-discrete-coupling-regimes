@@ -82,9 +82,3 @@ Figure_05/
 ```
 
 ---
-
-## 5. Nature Communications Figure Legend
-
-> **Figure 5: Discrete mRNA–protein coupling regimes govern cross-cohort machine learning predictability.**  
-> **(A, B)** Cross-cohort evaluation of baseline machine learning models predicting protein abundance from transcriptomics under Procedure 1 (independent cross-disease testing). Models trained on cholestatic fibrosis (BDL) and tested on toxic liver injury ($\text{CCl}_4$, **A**), or trained on $\text{CCl}_4$ and tested on BDL (**B**). Boxplots display Bravais–Pearson correlation coefficients ($\rho_{\text{BP}}$) stratified by DiPa co-regulation groups (DiPa 1 & 2, DiPa 3 & 4, DiPa 5 & 6, DiPa 8). Dashed lines indicate moderate ($\rho_{\text{BP}} = 0.5$, red) and high ($\rho_{\text{BP}} = 0.8$, green) predictive thresholds; bottom values indicate percentages of pairs achieving these criteria.  
-> **(C, D)** Representative prototypical gene–protein pairs selected at the 75th performance percentile across DiPa groups for subset animals (**C**, $\text{Baseline model: train BDL, test } \text{CCl}_4$) and all animals (**D**, $\text{Baseline model: train BDL, test } \text{CCl}_4 \text{ (all animals)}$). Scatter points represent individual murine samples colored by disease progression stage (Control, Intermediate, Disease). Inset annotations indicate median group metrics and single-pair validation statistics ($\rho_{\text{BP}}$, RMSE, NRMSE, $R^2$).
