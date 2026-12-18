@@ -1,7 +1,5 @@
 # ==============================================================================
 # SCRIPT: Cloud_Threshold_DataDriven.R
-# PROJECT: Multi-Omics Protein Modeling & Liver Fibrosis Consortium (Paper 1)
-# AUTHORS: Brunel Darwin Ngoune Domo, Andreas Groll, et al.
 # PURPOSE: Unsupervised Data-Driven Derivation of Multi-Omics Cloud Morphology
 #          Thresholds via 2D K-Means Clustering in the (Ratio, |Pearson R|) Space.
 #
