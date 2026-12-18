@@ -40,9 +40,6 @@ The 2D coordinate for each pair is: $(x_j, y_j) = \left( \log_2(\text{Ratio}_{G,
 | **`7`** | DiPa 7 | **Antagonistic / Inverted Regulation** | $(x \le -0.5, y \ge 0.5) \lor (x \ge 0.5, y \le -0.5)$ | 26 | 7 | — |
 | **Total** | | | | **943** | **943** | **410** |
 
-> [!NOTE]
-> **Cluster Harmonization Note:** Across all datasets, the canonical DiPa assignments are strictly synchronized: Cluster 7 contains exactly **26** pairs in $\text{CCl}_4$ and **7** pairs in BDL. The fold-change calculation evaluates all available biological replicates without premature omission of samples, ensuring exact alignment between raw count tables and normalized machine learning master matrices.
-
 ---
 
 ## 3. Unsupervised Data-Driven Cloud Morphology Derivation (`Cloud_Threshold_DataDriven.R`)
